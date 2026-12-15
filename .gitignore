@@ -1,0 +1,7 @@
+upstream/
+.env
+.env.*
+.venv/
+__pycache__/
+*.pem
+*.key
