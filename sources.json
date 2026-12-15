@@ -1,0 +1,19 @@
+{
+  "anthropic-skills": "https://github.com/anthropics/skills.git",
+  "agent-skills": "https://github.com/addyosmani/agent-skills.git",
+  "mem0": "https://github.com/mem0ai/mem0.git",
+  "dspy": "https://github.com/stanfordnlp/dspy.git",
+  "langgraph": "https://github.com/langchain-ai/langgraph.git",
+  "gpt-researcher": "https://github.com/assafelovic/gpt-researcher.git",
+  "crewai": "https://github.com/crewAIInc/crewAI.git",
+  "markitdown": "https://github.com/microsoft/markitdown.git",
+  "browser-use": "https://github.com/browser-use/browser-use.git",
+  "sequential-thinking": "https://github.com/modelcontextprotocol/servers.git",
+  "autogen": "https://github.com/microsoft/autogen.git",
+  "agent-reach": "https://github.com/Panniantong/Agent-Reach.git",
+  "openhands": "https://github.com/All-Hands-AI/OpenHands.git",
+  "awesome-agent-skills": "https://github.com/seb1n/awesome-ai-agent-skills.git",
+  "firecrawl": "https://github.com/firecrawl/firecrawl.git",
+  "superpowers": "https://github.com/obra/superpowers.git",
+  "context7": "https://github.com/upstash/context7.git"
+}
