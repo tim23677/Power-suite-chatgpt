@@ -1,0 +1,2 @@
+# AI Power Suite
+12 original workflow skills and 17 candidate upstream repositories. Run `python bootstrap.py` to list sources or `python bootstrap.py --clone all` to download them. Cloning is not installation. Review licenses, dependencies and security before execution; use separate environments. No external API costs without approval. The ChatGPT plugin is skills-only; external runtimes require separate deployment.
